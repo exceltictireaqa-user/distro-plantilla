@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "target": "es2020", // ver cual es la version mas actual que soporta nestjs
+        "module": "commonjs", // ver cual es la version mas actual que soporta nestjs
+        "declaration": true,
+        "composite": true,
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true
+    }
+}

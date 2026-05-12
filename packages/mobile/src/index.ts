@@ -1,0 +1,1 @@
+export { HelloMobile } from "./HelloMobile";

@@ -1,0 +1,15 @@
+{
+    "name": "distro-plantilla",
+    "private": true,
+    "workspaces": [
+        "packages/*"
+    ],
+    "scripts": {
+        "build": "tsc --build",
+        "clean": "tsc --build --clean",
+        "watch": "tsc --build --watch"
+    },
+    "dependencies": {
+        "typescript": "^6.0.3"
+    }
+}

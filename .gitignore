@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Archivos de compilación (Javascript y Mapas)
+dist/
+out/
+*.tsbuildinfo
+
+# Logs de error
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Configuración de IDE (Opcional)
+.vscode/
+.idea/
